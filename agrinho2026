@@ -1,0 +1,20 @@
+print("===== AGRO FORTE - CONTROLE DE PRODUÇÃO =====")
+
+produto = input("Produto cultivado: ")
+quantidade = float(input("Quantidade produzida (kg): "))
+preco = float(input("Preço por kg (R$): "))
+
+faturamento = quantidade * preco
+
+print("\n===== RELATÓRIO =====")
+print("Produto:", produto)
+print("Quantidade:", quantidade, "kg")
+print("Preço por kg: R$", preco)
+print("Faturamento total: R$", faturamento)
+
+if faturamento >= 10000:
+    print("Excelente produção!")
+elif faturamento >= 5000:
+    print("Boa produção!")
+else:
+    print("Produção pode ser melhorada.")
